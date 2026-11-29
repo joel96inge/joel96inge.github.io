@@ -5,7 +5,7 @@ var USUARIO = 'joel96inge';
 var APPS = [
   { repo: 'nexolag',  nombre: 'Nexolag',  desc: 'Base de datos de investigación: personas, familia, domicilios, antecedentes y fotos. Funciona en red local.' },
   { repo: 'celdamap', nombre: 'CeldaMap', desc: 'Carga planillas de antenas, dibuja la cobertura por azimut y exporta a Google Earth.' },
-  { repo: 'sadi',     nombre: 'SADI',     desc: 'Investigación sobre traducción de Lengua de Señas Argentina para denuncias.', docs: true }
+  { repo: 'sadi-docs', nombre: 'SADI',     desc: 'Investigación sobre traducción de Lengua de Señas Argentina para denuncias.', docs: true }
 ];
 
 var API = 'https://api.github.com/repos/' + USUARIO + '/';
