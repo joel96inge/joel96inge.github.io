@@ -49,7 +49,8 @@ function traerReleases(repo) {
 }
 
 function filaApp(app, releases) {
-  var tr = el('tr');
+  // id para enlazar directo a la app desde las propias apps: joel96inge.github.io/#nexolag
+  var tr = el('tr', null, { id: app.nombre.toLowerCase() });
   var url = 'https://github.com/' + USUARIO + '/' + app.repo;
   var tdNombre = el('td');
   tdNombre.appendChild(el('a', app.nombre, { href: url }));
@@ -100,6 +101,10 @@ Promise.all(APPS.map(function (a) { return traerReleases(a.repo); })).then(funct
     ul.appendChild(li);
   });
   if (!novedades.length) ul.appendChild(el('li', 'Todavía no hay versiones publicadas.', { 'class': 'gris' }));
+
+  // Las filas se arman después de cargar: si vino con #app, marcarla y bajar hasta ella.
+  var destino = location.hash && document.getElementById(location.hash.slice(1));
+  if (destino) { destino.className = 'destacada'; destino.scrollIntoView(); }
 
   var feeds = document.getElementById('feeds');
   APPS.filter(function (a) { return !a.docs; }).forEach(function (a, i) {

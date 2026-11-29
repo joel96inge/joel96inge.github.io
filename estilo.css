@@ -29,3 +29,6 @@ hr { border: 0; border-top: 1px solid #ccc; margin-top: 3em; }
 @media (max-width: 600px) {
   th:nth-child(3), td:nth-child(3) { display: none; }
 }
+
+tr.destacada td { background: #fff6d5; }
+@media (prefers-color-scheme: dark) { tr.destacada td { background: #3a3420; } }
