@@ -3,48 +3,75 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>joel96inge</title>
-<meta name="description" content="Herramientas de forense e investigación.">
+<title>joel96inge · apps e investigación</title>
+<meta name="description" content="Apps gratuitas de forense e investigación (Nexolag, CeldaMap) y SADI, investigación sobre traducción de Lengua de Señas Argentina.">
+<link rel="canonical" href="https://joel96inge.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="joel96inge · apps e investigación">
+<meta property="og:description" content="Apps gratuitas de forense e investigación y SADI, investigación sobre Lengua de Señas Argentina.">
+<meta property="og:url" content="https://joel96inge.github.io/">
+<meta name="theme-color" content="#fdfdfb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1b1b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a4fa0'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' text-anchor='middle' fill='%23fff'%3Ej%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 
-<h1>joel96inge</h1>
-<p>Herramientas de forense e investigación. Las descargas están en cada app; el código no es público por ahora.</p>
+<header>
+  <h1><a href="./">joel96inge</a></h1>
+  <p class="lema">Apps de forense e investigación, y una investigación sobre Lengua de Señas Argentina.</p>
+  <nav aria-label="Secciones">
+    <a href="#apps">apps</a>
+    <a href="#investigacion">investigación</a>
+    <a href="#novedades">novedades</a>
+    <a href="#colaborar">colaborar</a>
+    <a href="#contacto">contacto</a>
+  </nav>
+</header>
 
-<h2>apps</h2>
-<table id="apps">
-  <thead>
-    <tr><th>nombre</th><th>versión</th><th>qué hace</th><th>descargas</th></tr>
-  </thead>
-  <tbody>
-    <!-- lo completa apps.js con la última versión de cada repo -->
-  </tbody>
-</table>
-<noscript><p>Sin JavaScript no se ven las versiones. Los repos están en <a href="https://github.com/joel96inge">github.com/joel96inge</a>.</p></noscript>
+<main>
+<section id="apps" aria-labelledby="t-apps">
+  <h2 id="t-apps">apps</h2>
+  <p>Gratis. Las descargas están en cada app; el código no es público por ahora.</p>
+  <div class="tarjetas" id="lista-apps"></div>
+  <noscript><p>Sin JavaScript no se ven las apps ni sus versiones. Están en <a href="https://github.com/joel96inge">github.com/joel96inge</a>.</p></noscript>
+</section>
 
-<h2>novedades</h2>
-<ul id="novedades">
-  <li class="gris">cargando…</li>
-</ul>
-<p class="gris">Para enterarte de cada versión nueva: entrá al repo de la app, <i>Watch → Custom → Releases</i>. O seguí el feed RSS de cada una: <span id="feeds"></span>.</p>
+<section id="investigacion" aria-labelledby="t-inv">
+  <h2 id="t-inv">investigación</h2>
+  <div class="tarjetas" id="lista-investigacion"></div>
+</section>
 
-<h2 id="colaborar">colaborar</h2>
-<p>Las apps son gratis. Si alguna te sirvió y querés dar una mano:</p>
-<ul>
-  <li>PayPal: joel96inge@gmail.com</li>
-  <li>Prex: <span class="pendiente">[pendiente]</span></li>
-</ul>
-<p>También ayuda probarlas y avisar lo que falla, o pasarlas a quien le pueda servir.</p>
+<section id="novedades" aria-labelledby="t-nov">
+  <h2 id="t-nov">novedades</h2>
+  <ul id="lista-novedades">
+    <li class="gris">cargando…</li>
+  </ul>
+  <p class="gris">Para enterarte de cada versión nueva: entrá al repo de la app, <i>Watch → Custom → Releases</i>, o seguí su feed RSS: <span id="feeds"></span>.</p>
+</section>
 
-<h2>contacto</h2>
-<ul>
-  <li>GitHub: <a href="https://github.com/joel96inge">joel96inge</a></li>
-  <li>Errores o pedidos: abrí un <i>issue</i> en el repo de la app.</li>
-</ul>
+<section id="colaborar" aria-labelledby="t-col">
+  <h2 id="t-col">colaborar</h2>
+  <p>Las apps son gratis. Si alguna te sirvió y querés dar una mano:</p>
+  <ul>
+    <li>PayPal: joel96inge@gmail.com</li>
+    <!-- Prex: agregar acá cuando esté el dato -->
+  </ul>
+  <p>También ayuda probarlas y avisar lo que falla, o pasarlas a quien le pueda servir.</p>
+</section>
 
-<hr>
-<p class="gris" id="pie">Las versiones se leen de GitHub al abrir la página.</p>
+<section id="contacto" aria-labelledby="t-con">
+  <h2 id="t-con">contacto</h2>
+  <ul>
+    <li>GitHub: <a href="https://github.com/joel96inge">joel96inge</a></li>
+    <li>Errores o pedidos: abrí un <i>issue</i> en el repo de la app.</li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p class="gris" id="pie">Las versiones se leen de GitHub al abrir la página.</p>
+</footer>
 
 <script src="apps.js"></script>
 </body>
