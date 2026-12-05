@@ -22,7 +22,7 @@ function fecha(iso) {
 function plataforma(nombreArchivo) {
   var n = nombreArchivo.toLowerCase();
   if (/\.(exe|msi)$/.test(n) || (n.indexOf('windows') !== -1 && /\.zip$/.test(n))) return 'Windows';
-  if (/\.(appimage|deb|rpm)$/.test(n) || n.indexOf('linux') !== -1) return 'Linux';
+  if (/\.(appimage|deb|rpm)$/.test(n) || n.indexOf('linux') !== -1) return 'GNU/Linux';
   if (/\.(apk|aab)$/.test(n)) return 'Android';
   return null;
 }
